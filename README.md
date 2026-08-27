@@ -65,60 +65,71 @@ stack can see.
 - **A language model that translates intent into a scenario** — from a closed
   catalog, schema-validated, and fully disableable so the system works offline
 
+Degree project, in active development: the interface layer and the synthetic
+engine run today with 66 tests; the orchestrator is specified and being built.
+
 `Python` · `FastAPI` · `Pydantic` · `React` · `TypeScript` · `Wazuh` · `Proxmox VE` · `Ansible`
 
 <a href="https://github.com/Angeltthx/Cyberrange"><b>View repository →</b></a>
 
 <br>
 
-### Territorios Vivos
+### Territorios Vivos AR — Augmented reality in the browser
 
-Web platform presenting geographic and multimedia content through an interactive
-interface. The interesting constraint was volume: a large catalog of video that
-had to stay responsive without collapsing the initial load.
+Point a phone at an illustrated map of Nuquí, Chocó and four 3D icons appear over
+it, each anchored to an animal and each with its own synthesized sound. No app to
+install, no paid licences, and it has to work on iPhone — which is what ruled
+WebXR out and made the tracking engine a decision rather than a default.
 
-`React` · `TypeScript` · `Interactive maps` · `Vimeo API`
+Hexagonal architecture, and here it earns its keep: the domain never imports
+Three.js or MindAR, so the tracking engine hangs off a single port and can be
+replaced the day Safari ships WebXR. No 3D assets and no audio files either —
+the geometry and the timbres are generated from a declarative profile, which is
+why marker alignment can be verified in a plain browser page, with no camera and
+no phone.
 
-<a href="https://github.com/Angeltthx/[repo]"><b>View repository →</b></a>
+`TypeScript` · `Three.js` · `MindAR` · `Web Audio` · `Vite`
 
-<br>
-
-### EnergyDistributionAPI
-
-Backend system that processes, stores and analyzes electric power distribution
-data, exposing the analytical layer through a REST API. Most of the work was in
-the database architecture and in loading historical data efficiently.
-
-`C#` · `.NET` · `SQL` · `REST API`
-
-<a href="https://github.com/Angeltthx/[repo]"><b>View repository →</b></a>
+<a href="https://github.com/Angeltthx/WebApp-Territorios-vivos-AR"><b>View repository →</b></a>
 
 <br>
 
-### Payroll Management System
+### Distriaves — Document package verifier
 
-Payroll solution covering employees, contracts and settlements, with the business
-rules implemented as database logic in PL/SQL. Relational design, stored
-procedures and automated processes.
+A salesperson reviews a client onboarding package before submitting it, and the
+tool measures what can actually be measured: blank pages, washed-out scans, a
+missing signature, empty fields, data that has to match the tax document. Every
+finding is drawn as a box over the page itself, where the problem is.
 
-`Java` · `Oracle` · `PL/SQL`
+The thresholds aren't guesses — they were calibrated against 34 pages from five
+packages that had already been approved. And the README reports the weak part
+instead of hiding it: fewer than a third of pages get field-level precision, the
+rest get a band. A box in the wrong place destroys trust faster than a correct
+one builds it, so the bias is toward saying "not sure".
 
-<a href="https://github.com/Angeltthx/[repo]"><b>View repository →</b></a>
+`Node.js` · `Express` · `SQLite` · `pdf.js` · `JavaScript`
 
-<br>
-
-### ZonaFitGYM
-
-Gym management application with client administration and CRUD operations exposed
-through several interfaces over the same backend.
-
-`Java` · `Spring Boot` · `JSF` · `PrimeFaces`
-
-<a href="https://github.com/Angeltthx/[repo]"><b>View repository →</b></a>
+<a href="https://github.com/Angeltthx/WebApp-Automatizacion-Distriaves"><b>View repository →</b></a>
 
 <br>
 
----
+### Bucaramanga Seismic Nest — 26 years of catalog data
+
+An analysis of one of the most active intermediate-depth earthquake zones in the
+world: 1,264 events pulled from the USGS API, loaded incrementally into SQLite
+and explored through a dashboard.
+
+Two of the findings are about the data rather than the geology, which is the part
+I found worth writing down: the catalog is truncated from below — 90% of events
+are magnitude 2.5 or greater, the opposite of what Gutenberg-Richter predicts —
+and the drop in events between 2009 and 2013 looks like a catalog artifact, since
+the annual count falls to a quarter while mean depth stays flat.
+
+`Python` · `pandas` · `SQLAlchemy` · `SQLite` · `Streamlit`
+
+<a href="https://github.com/Angeltthx/Proyecto-analizador-Nido-Sismico"><b>View repository →</b></a>
+
+<br>---
 
 ## Tech stack
 

@@ -76,17 +76,17 @@ engine run today with 66 tests; the orchestrator is specified and being built.
 
 ### Territorios Vivos AR — Augmented reality in the browser
 
-Point a phone at an illustrated map of Nuquí, Chocó and four 3D icons appear over
-it, each anchored to an animal and each with its own synthesized sound. No app to
+Point a phone at an illustrated map of Nuquí, Chocó and five animals come up on it:
+a whale, a guan, a crab, a turtle and a harlequin frog. Getting closer unlocks
+each one, with its own animated 3D model, recorded sound and narration. No app to
 install, no paid licences, and it has to work on iPhone — which is what ruled
 WebXR out and made the tracking engine a decision rather than a default.
 
 Hexagonal architecture, and here it earns its keep: the domain never imports
-Three.js or MindAR, so the tracking engine hangs off a single port and can be
-replaced the day Safari ships WebXR. No 3D assets and no audio files either —
-the geometry and the timbres are generated from a declarative profile, which is
-why marker alignment can be verified in a plain browser page, with no camera and
-no phone.
+Three.js or MindAR, so replacing the tracking engine means changing adapters, not
+rules. Models are compressed for mobile, sound sources are credited in the
+repository with author and licence, and marker alignment can be verified in a
+plain browser page, with no camera and no phone.
 
 `TypeScript` · `Three.js` · `MindAR` · `Web Audio` · `Vite`
 
@@ -109,7 +109,7 @@ one builds it, so the bias is toward saying "not sure".
 
 `Node.js` · `Express` · `SQLite` · `pdf.js` · `JavaScript`
 
-<a href="https://github.com/Angeltthx/WebApp-Automatizacion-Distriaves"><b>View repository →</b></a>
+<sub>Private repository</sub>
 
 <br>
 
@@ -129,7 +129,9 @@ the annual count falls to a quarter while mean depth stays flat.
 
 <a href="https://github.com/Angeltthx/Proyecto-analizador-Nido-Sismico"><b>View repository →</b></a>
 
-<br>---
+<br>
+
+---
 
 ## Tech stack
 
@@ -225,7 +227,7 @@ dependency changed its terms costs almost nothing early and a great deal late.
   <a href="mailto:angelotthx@gmail.com">
     <img src="https://img.shields.io/badge/Email-6E5BFF?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/[verifica-tu-usuario]">
+  <a href="https://www.linkedin.com/in/angel-garcia-dev">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Angeltthx">

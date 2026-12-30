@@ -32,7 +32,7 @@ My degree project is a cyber range, so lately I spend my time on virtualization,
 
 ## Stack
 
-<img src="assets/stack.svg" width="100%" alt="Interface: React, TypeScript, Three.js, Vite. Services: FastAPI, Spring Boot, .NET, Node.js. Data: Oracle PL/SQL, PostgreSQL, MySQL, SQLite. Infrastructure: Docker, Linux, Proxmox, Wazuh, Ansible.">
+<img src="assets/stack.svg" width="100%" alt="Languages: Java, C#, Python, TypeScript, JavaScript, SQL. Interface: React, Three.js, HTML5, CSS3, Vite. Services: Spring Boot, .NET, FastAPI, Node.js. Data: Oracle PL/SQL, PostgreSQL, MySQL, SQLite. Infrastructure: Docker, Linux, Ansible, Proxmox, Wazuh. Tools: Git, GitHub Actions.">
 
 ## How I work
 

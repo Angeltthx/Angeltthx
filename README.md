@@ -14,7 +14,8 @@ My degree project is a cyber range, so lately I spend my time on virtualization,
 ## Projects
 
 <p align="center"><a href="https://github.com/Angeltthx/Cyberrange"><img src="assets/cyberrange.svg" width="364" alt="CyberRange: a security lab where one attack stage always goes undetected, on purpose"></a>&nbsp;<a href="https://github.com/Angeltthx/WebApp-Territorios-vivos-AR"><img src="assets/territorios-vivos.svg" width="364" alt="Territorios Vivos AR: point a phone at the map of Nuquí and five animals come up, no app to install"></a></p>
-<p align="center"><img src="assets/document-verifier.svg" width="364" alt="Document verifier: boxes every problem on the page before the package is sent. Private repository">&nbsp;<a href="https://github.com/Angeltthx/Proyecto-analizador-Nido-Sismico"><img src="assets/seismic-nest.svg" width="364" alt="Bucaramanga seismic nest: 26 years of earthquakes, 1,148 of 1,264 sit in a layer 40 km thick"></a></p>
+<p align="center"><a href="https://github.com/Angeltthx/centro-de-practicas"><img src="assets/centro-practicas.svg" width="364" alt="Centro de prácticas: sorts the inbox, drops the noise and puts the interviews where I can see them"></a>&nbsp;<a href="https://github.com/Angeltthx/Proyecto-analizador-Nido-Sismico"><img src="assets/seismic-nest.svg" width="364" alt="Bucaramanga seismic nest: 26 years of earthquakes, 1,148 of 1,264 sit in a layer 40 km thick"></a></p>
+<p align="center"><a href="https://github.com/Angeltthx/terrys-menu-web"><img src="assets/terrys-menu.svg" width="732" alt="Terry's 3D menu: scan the QR code, scroll, and the dishes climb off the page. In use at a burger restaurant in Riohacha and Barranquilla"></a></p>
 
 <details>
 <summary><b>What's behind each one</b></summary>
@@ -24,9 +25,11 @@ My degree project is a cyber range, so lately I spend my time on virtualization,
 
 **[Territorios Vivos AR](https://github.com/Angeltthx/WebApp-Territorios-vivos-AR).** It had to work on iPhone, which ruled out WebXR. The domain never imports Three.js or MindAR, so the tracking engine can be replaced without touching the rules. *TypeScript, Three.js, MindAR, Web Audio.*
 
-**Document verifier.** Checks client onboarding packages for blank pages, faint scans, missing signatures and data that doesn't match. When it isn't sure where a problem is, it says so. *Node.js, Express, SQLite, pdf.js.*
+**[Centro de prácticas](https://github.com/Angeltthx/centro-de-practicas).** A panel for the internship hunt: it classifies incoming email, filters job openings and keeps interviews and deadlines on one screen. Each account has its own database, passwords use Argon2, and session tokens are stored only as hashes. *Python, FastAPI, SQLModel, SQLite, Playwright.*
 
 **[Bucaramanga seismic nest](https://github.com/Angeltthx/Proyecto-analizador-Nido-Sismico).** 1,264 events from the USGS catalog. The drop between 2009 and 2013 looks like a gap in the catalog, because the mean depth stays flat. *Python, pandas, SQLAlchemy, SQLite, Streamlit.*
+
+**[Terry's 3D menu](https://github.com/Angeltthx/terrys-menu-web).** Built for customers' phones: at most two 3D models stay loaded, slow connections get a lighter version, and if a model fails the photo stays. See it at [menu.terrysbeef.com](https://menu.terrysbeef.com). *JavaScript, model-viewer, WebGL, Canvas, Web Audio.*
 
 </details>
 
